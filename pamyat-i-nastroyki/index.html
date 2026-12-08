@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Память проекта и настройки Claude Code - Claude Code: шпаргалка команд на русском</title>
+<meta name="description" content="Как работают CLAUDE.md, /init, /memory, /permissions, /mcp и /add-dir, как не перегружать контекст. Шпаргалка по документации.">
+<link rel="canonical" href="https://maximsamus.github.io/claude-code-shpargalka/pamyat-i-nastroyki/">
+<style>body{font:17px/1.65 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#1d1d22;background:#fff;margin:0}
+header{background:#2a1740;color:#fff;padding:14px 20px}header a{color:#fff;text-decoration:none;font-weight:600}
+nav{background:#f3eef8;padding:10px 20px;font-size:15px}nav a{margin-right:16px;color:#5b2a86;text-decoration:none}
+main{max-width:760px;margin:0 auto;padding:24px 20px}h1{font-size:30px;line-height:1.25}h2{font-size:22px;margin-top:32px}
+a{color:#7a1f3d}table{border-collapse:collapse;width:100%;font-size:15px}td,th{border:1px solid #d8d0e0;padding:6px 10px;text-align:left;vertical-align:top}
+code{background:#f3eef8;padding:1px 5px;border-radius:4px}pre{background:#f3eef8;padding:12px;overflow:auto;border-radius:6px}
+footer{max-width:760px;margin:0 auto;padding:20px;color:#666;font-size:14px;border-top:1px solid #eee}</style>
+</head>
+<body>
+<header><a href="/claude-code-shpargalka/">Claude Code: шпаргалка команд на русском</a></header>
+<nav><a href="/claude-code-shpargalka/">Главная</a><a href="/claude-code-shpargalka/ustanovka/">Установка</a><a href="/claude-code-shpargalka/komandy/">Команды</a><a href="/claude-code-shpargalka/pamyat-i-nastroyki/">Память</a><a href="/claude-code-shpargalka/izmeneniya-i-parallelnaya-rabota/">Проверка и параллель</a></nav>
+<main>
+<h1>Память проекта и настройки в Claude Code</h1>
+<h2>CLAUDE.md</h2>
+<p>Это файл с правилами проекта. В первом сеансе в репозитории запустите <code>/init</code>, чтобы получить стартовый вариант, затем <code>/memory</code>, чтобы его доработать. Команда <code>/clear</code> очищает разговор, но память проекта остаётся.</p>
+<h2>Права и подтверждения</h2>
+<p>Команда <code>/permissions</code> открывает правила: что Claude Code делает без вопроса, а что требует подтверждения. Дополнительную папку для доступа к файлам добавляет <code>/add-dir &lt;путь&gt;</code>. Документация уточняет, что большая часть настроек из <code>.claude/</code> в добавленной папке не подхватывается.</p>
+<h2>Внешние инструменты</h2>
+<p>Серверы MCP настраивает команда <code>/mcp</code>.</p>
+<h2>Размер контекста</h2>
+<p>Следите за заполнением окна командой <code>/context</code>. Когда разговор длинный, <code>/compact</code> сжимает его. Размер, при котором сжатие включается само, задаёт <code>/autocompact</code>: например, значение <code>500k</code> или <code>auto</code>.</p>
+<h2>Свои навыки</h2>
+<p>Если вы часто вставляете в чат одну и ту же инструкцию, оформите её как skill: файл <code>SKILL.md</code> загружается только тогда, когда нужен, и почти не расходует контекст.</p>
+<p>Общий разбор с российскими реалиями доступа - <a href="https://claudelab.ru/journal/guides/kak-oplatit-claude-pro-max-iz-rossii">подробный разбор</a> у ClaudeLab. Первоисточники: <a href="https://code.claude.com/docs/en/memory">память</a>, <a href="https://code.claude.com/docs/en/permissions">разрешения</a>, <a href="https://code.claude.com/docs/en/skills">skills</a>.</p>
+</main>
+<footer>Команды и параметры сверены с документацией Claude Code 8 декабря 2026 г.. Набор команд зависит от версии, платформы и тарифа, поэтому в вашей сессии он может отличаться. Первоисточник: <a href="https://code.claude.com/docs/en/commands">справочник команд</a>.</footer>
+</body>
+</html>
